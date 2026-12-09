@@ -6,7 +6,7 @@ const MAX_CHARS = 240;
 
 const direction = "falls";
 const catalyst =
-  "the November CPI print at 8:30 ET on Dec 10 will read hot and lock in the Fed's hawkish dot plot";
+  "the November CPI print at 8:30 ET on Dec 10 will read hot, killing hopes of a dovish 2027 Fed path";
 const invalidation = "$1,518.35";
 
 function validateCall(text: string): string {
@@ -22,7 +22,7 @@ function validateCall(text: string): string {
 
 function assembleCall(): string {
   const first = `ETH ${direction} tomorrow: ${catalyst}.`;
-  const second = `A print above ${invalidation} proves this call wrong.`;
+  const second = `ETH trading above ${invalidation} proves this call wrong.`;
   return validateCall(`${first} ${second}`);
 }
 
